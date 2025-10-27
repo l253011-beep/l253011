@@ -1,0 +1,68 @@
+body{
+    background-color: rgb(198, 248, 253);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#container{
+    width: 80%;
+    margin: 10px auto;
+    border: 3px solid purple;
+    background-color: rgb(255, 249, 196);
+    padding: 100px;
+    box-shadow: 0 0 10px rgb(141, 12, 12);
+}
+#header{
+    text-align: center;
+    border-bottom: 2px solid rgb(166, 214, 146);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+h1{
+    color: rgb(80, 121, 108);
+}
+.subtitle{
+    color: black;
+    font-style: italic;
+}
+#main{
+    display: flex;
+}
+#sidebar{
+    width: 25%;
+    background-color: rgb(177, 115, 91);
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+#header2{
+    border-bottom: 2px solid white;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+h2{
+    color: white;
+}
+li{
+    color: white;
+}
+li>a{
+    color: white;
+}
+#content{
+    width: 70%;
+    margin-left: 5%;
+}
+.post{
+    border: 2px solid rgb(99, 141, 124);
+    background-color: rgb(179, 218, 194);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+h3{
+    color: white;
+}
+.quote{
+    color: red;
+}
